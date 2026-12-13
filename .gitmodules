@@ -1,5 +1,8 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/tradinglookup/tradinglookup.r-universe.dev
 	branch = HEAD
+[submodule "tradinglookup"]
+	path = tradinglookup
+	url = https://github.com/tradinglookup/tradinglookup-r
+	branch = main
