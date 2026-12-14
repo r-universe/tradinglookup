@@ -1,0 +1,10 @@
+{
+  "title": "TradingLookup Open Financial Datasets (R-universe)",
+  "description": "Zero-authentication R packages for CC BY 4.0 open financial, market microstructure, and regulatory research datasets published by TradingLookup.",
+  "url": "https://tradinglookup.com/data/",
+  "academic_citations": "https://tradinglookup.com/academic-citations/",
+  "mcp_endpoint": "https://tradinglookup.com/mcp",
+  "license_code": "MIT",
+  "license_data": "CC BY 4.0",
+  "maintainer": "Sydney Stones <hello@tradinglookup.com>"
+}
